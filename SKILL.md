@@ -1,6 +1,18 @@
 ---
 name: imap-smtp-email
-description: Read and send email via IMAP/SMTP. Check for new/unread messages, fetch content, search mailboxes, mark as read/unread, and send emails with attachments. Works with any IMAP/SMTP server including Gmail, Outlook, 163.com, vip.163.com, 126.com, vip.126.com, 188.com, and vip.188.com.
+description: 邮件收发管理工具。当用户需要通过IMAP协议接收邮件(收取/查看/搜索/下载附件/标记已读未读)、通过SMTP协议发送邮件(纯文本/HTML/带附件/多收件人/CC/BCC)、管理邮箱文件夹(列出/切换邮箱)、配置邮件服务器(Gmail/Outlook/163/126/188/QQ等)、处理邮件搜索过滤(按发件人/主题/时间/已读状态)、处理邮件授权码(163授权码/Gmail应用密码)等相关操作时立即使用。支持check检查新邮件、fetch获取完整内容、download下载附件、search搜索邮件、mark-read/mark-unread标记状态、list-mailboxes列出邮箱、send发送邮件等完整IMAP/SMTP功能。
+trigger:
+  - 收发邮件
+  - 检查邮件
+  - 发送邮件
+  - 下载附件
+  - 搜索邮件
+  - IMAP配置
+  - SMTP设置
+  - 163邮箱
+  - Gmail邮件
+  - Outlook邮件
+  - 邮件授权码
 ---
 
 # IMAP/SMTP Email Tool
